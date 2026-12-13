@@ -1,0 +1,3 @@
+name,total,note
+x,=SUM(A1:A2),|calc x
+# EXAMPLE ONLY - DO NOT USE
